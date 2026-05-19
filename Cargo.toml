@@ -1,0 +1,19 @@
+[package]
+name = "xdemos"
+version = "0.1.2"
+authors = ["Michael"]
+description = "launcher for xscreensaver demos"
+license = "MIT OR Apache-2.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+clap                = { version = "4.5", features = ["derive", "env"] }
+ctrlc               = "*"
+env_logger          = "*"
+log                 = "*"
+rand                = "*"
+pretty_env_logger   = "*"
+wait-timeout        = "*"
+x11rb               = { version = "*", features = ["allow-unsafe-code", "xkb"] }
+nix                 = "*"

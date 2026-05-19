@@ -1,0 +1,11 @@
+# rust
+debug/
+target/
+**/*.rs.bk
+Cargo.lock
+
+# editor
+.*.swp
+.*.swo
+.idea/
+.vscode/
